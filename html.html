@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+
+  <h1>Mural de <span>Posts</span></h1>
+ 
+  <div class="api-pill">
+    <span class="api-dot"></span>
+    jsonplaceholder.typicode.com/posts/{id}
+  </div>
+ 
+  <button onclick="carregarPost()">Carregar Post Aleatório ↻</button>
+ 
+  <div class="loading" id="loading">
+    <div class="spinner"></div>
+    <span>Buscando post na API...</span>
+  </div>
+ 
+  <div class="error-box" id="erro"></div>
+ 
+  <div class="card" id="card-post">
+    <div class="post-numero" id="post-numero"></div>
+    <div class="post-titulo" id="post-titulo"></div>
+    <div class="post-corpo"  id="post-corpo"></div>
+  </div>
+ 
+  <div class="contador" id="contador"></div>
+ 
+</div>
+ 
+<script src="js.js"></script>
+</body>
+</html>
